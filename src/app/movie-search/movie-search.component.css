@@ -1,0 +1,45 @@
+.movie-search-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+input {
+  width: calc(100% - 60px);
+  padding: 10px;
+  margin-right: 8px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 10px;
+}
+
+.movie-list {
+  margin-top: 20px;
+}
+
+.movie-item {
+  display: inline-block;
+  width: 150px;
+  margin: 10px;
+  vertical-align: top;
+}
+
+.movie-item img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.movie-item h2 {
+  font-size: 16px;
+  margin: 10px 0 5px;
+}
+
+.movie-item p {
+  font-size: 14px;
+  color: #666;
+}
